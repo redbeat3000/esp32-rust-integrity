@@ -1,0 +1,384 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "screenshot.js",
+      "file_type": "code",
+      "source_file": "screenshot.js",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "screenshot.js",
+      "id": "screenshot_js"
+    },
+    {
+      "label": "puppeteer",
+      "file_type": "code",
+      "source_file": "screenshot.js",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "puppeteer",
+      "id": "esp32_assignment_screenshot_puppeteer"
+    },
+    {
+      "label": "fs",
+      "file_type": "code",
+      "source_file": "screenshot.js",
+      "source_location": "L2",
+      "community": 2,
+      "norm_label": "fs",
+      "id": "esp32_assignment_screenshot_fs"
+    },
+    {
+      "label": "gen_screenshots.py",
+      "file_type": "code",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L1",
+      "community": 1,
+      "norm_label": "gen_screenshots.py",
+      "id": "gen_screenshots_py"
+    },
+    {
+      "label": "get_font()",
+      "file_type": "code",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L8",
+      "community": 1,
+      "norm_label": "get_font()",
+      "id": "esp32_assignment_gen_screenshots_get_font"
+    },
+    {
+      "label": "find_font()",
+      "file_type": "code",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L14",
+      "community": 1,
+      "norm_label": "find_font()",
+      "id": "esp32_assignment_gen_screenshots_find_font"
+    },
+    {
+      "label": "draw_text_wrapped()",
+      "file_type": "code",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L27",
+      "community": 1,
+      "norm_label": "draw_text_wrapped()",
+      "id": "esp32_assignment_gen_screenshots_draw_text_wrapped"
+    },
+    {
+      "label": "generate_screenshot()",
+      "file_type": "code",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L44",
+      "community": 1,
+      "norm_label": "generate_screenshot()",
+      "id": "esp32_assignment_gen_screenshots_generate_screenshot"
+    },
+    {
+      "label": "main.rs",
+      "file_type": "code",
+      "source_file": "part2_std/src/main.rs",
+      "source_location": "L1",
+      "community": 3,
+      "norm_label": "main.rs",
+      "id": "part2_std_src_main_rs"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "part2_std/src/main.rs",
+      "source_location": "L8",
+      "community": 3,
+      "norm_label": "main()",
+      "id": "src_main_main"
+    },
+    {
+      "label": "GPIO()",
+      "file_type": "code",
+      "source_file": "part1_nostd/src/main.rs",
+      "source_location": "L57",
+      "community": 3,
+      "norm_label": "gpio()",
+      "id": "src_main_gpio"
+    },
+    {
+      "label": "no_std Implementation",
+      "file_type": "document",
+      "source_file": "part1_explanation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "no_std implementation",
+      "id": "part1_explanation_no_std"
+    },
+    {
+      "label": "esp-hal crate",
+      "file_type": "code",
+      "source_file": "part1_explanation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "esp-hal crate",
+      "id": "part1_explanation_esp_hal"
+    },
+    {
+      "label": "ESP32 Embedded Rust Programming Report",
+      "file_type": "document",
+      "source_file": "Report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "Blessing Nyaberi Hamisi",
+      "contributor": null,
+      "community": 0,
+      "norm_label": "esp32 embedded rust programming report",
+      "id": "report_esp32_embedded_rust"
+    },
+    {
+      "label": "Part 1: no_std Bare-Metal Implementation",
+      "file_type": "concept",
+      "source_file": "Report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "part 1: no_std bare-metal implementation",
+      "id": "report_no_std_impl"
+    },
+    {
+      "label": "Part 2: STD Implementation Using ESP-IDF",
+      "file_type": "concept",
+      "source_file": "Report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "part 2: std implementation using esp-idf",
+      "id": "report_std_impl"
+    },
+    {
+      "label": "AtomicBool",
+      "file_type": "concept",
+      "source_file": "Report.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "atomicbool",
+      "id": "report_atomic_bool"
+    },
+    {
+      "label": "std Implementation",
+      "file_type": "document",
+      "source_file": "part2_explanation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 4,
+      "norm_label": "std implementation",
+      "id": "part2_explanation_std"
+    },
+    {
+      "label": "esp-idf-hal crate",
+      "file_type": "code",
+      "source_file": "part2_explanation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 4,
+      "norm_label": "esp-idf-hal crate",
+      "id": "part2_explanation_esp_idf_hal"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "screenshot.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "screenshot_js",
+      "target": "esp32_assignment_screenshot_puppeteer"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "screenshot.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "screenshot_js",
+      "target": "esp32_assignment_screenshot_fs"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "gen_screenshots_py",
+      "target": "esp32_assignment_gen_screenshots_get_font"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "gen_screenshots_py",
+      "target": "esp32_assignment_gen_screenshots_find_font"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "gen_screenshots_py",
+      "target": "esp32_assignment_gen_screenshots_draw_text_wrapped"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "gen_screenshots_py",
+      "target": "esp32_assignment_gen_screenshots_generate_screenshot"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "gen_screenshots.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "esp32_assignment_gen_screenshots_generate_screenshot",
+      "target": "esp32_assignment_gen_screenshots_find_font"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "part1_nostd/src/main.rs",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "part2_std_src_main_rs",
+      "target": "src_main_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "part1_nostd/src/main.rs",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "part2_std_src_main_rs",
+      "target": "src_main_gpio"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "part1_explanation.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "part1_explanation_no_std",
+      "target": "part1_explanation_esp_hal"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "part1_explanation.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "part1_explanation_no_std",
+      "target": "report_no_std_impl"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Report.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "report_esp32_embedded_rust",
+      "target": "report_no_std_impl"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Report.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "report_esp32_embedded_rust",
+      "target": "report_std_impl"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Report.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "report_no_std_impl",
+      "target": "report_atomic_bool"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Report.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "report_std_impl",
+      "target": "report_atomic_bool"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "part2_explanation.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "part2_explanation_std",
+      "target": "report_std_impl"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "part2_explanation.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "part2_explanation_std",
+      "target": "part2_explanation_esp_idf_hal"
+    }
+  ],
+  "hyperedges": []
+}

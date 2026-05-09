@@ -1,0 +1,120 @@
+{
+  "communities": {
+    "0": [
+      "part1_explanation_esp_hal",
+      "part1_explanation_no_std",
+      "report_atomic_bool",
+      "report_esp32_embedded_rust",
+      "report_no_std_impl",
+      "report_std_impl"
+    ],
+    "1": [
+      "esp32_assignment_gen_screenshots_draw_text_wrapped",
+      "esp32_assignment_gen_screenshots_find_font",
+      "esp32_assignment_gen_screenshots_generate_screenshot",
+      "esp32_assignment_gen_screenshots_get_font",
+      "gen_screenshots_py"
+    ],
+    "2": [
+      "esp32_assignment_screenshot_fs",
+      "esp32_assignment_screenshot_puppeteer",
+      "screenshot_js"
+    ],
+    "3": [
+      "part2_std_src_main_rs",
+      "src_main_gpio",
+      "src_main_main"
+    ],
+    "4": [
+      "part2_explanation_esp_idf_hal",
+      "part2_explanation_std"
+    ]
+  },
+  "cohesion": {
+    "0": 0.4,
+    "1": 0.5,
+    "2": 0.67,
+    "3": 0.67,
+    "4": 1.0
+  },
+  "gods": [
+    {
+      "id": "report_no_std_impl",
+      "label": "Part 1: no_std Bare-Metal Implementation",
+      "degree": 3
+    },
+    {
+      "id": "report_std_impl",
+      "label": "Part 2: STD Implementation Using ESP-IDF",
+      "degree": 3
+    },
+    {
+      "id": "esp32_assignment_gen_screenshots_find_font",
+      "label": "find_font()",
+      "degree": 2
+    },
+    {
+      "id": "esp32_assignment_gen_screenshots_generate_screenshot",
+      "label": "generate_screenshot()",
+      "degree": 2
+    },
+    {
+      "id": "part1_explanation_no_std",
+      "label": "no_std Implementation",
+      "degree": 2
+    },
+    {
+      "id": "report_esp32_embedded_rust",
+      "label": "ESP32 Embedded Rust Programming Report",
+      "degree": 2
+    },
+    {
+      "id": "report_atomic_bool",
+      "label": "AtomicBool",
+      "degree": 2
+    },
+    {
+      "id": "part2_explanation_std",
+      "label": "std Implementation",
+      "degree": 2
+    },
+    {
+      "id": "esp32_assignment_screenshot_puppeteer",
+      "label": "puppeteer",
+      "degree": 1
+    },
+    {
+      "id": "esp32_assignment_screenshot_fs",
+      "label": "fs",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "std Implementation",
+      "target": "Part 2: STD Implementation Using ESP-IDF",
+      "source_files": [
+        "part2_explanation.md",
+        "Report.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "no_std Implementation",
+      "target": "Part 1: no_std Bare-Metal Implementation",
+      "source_files": [
+        "part1_explanation.md",
+        "Report.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    }
+  ],
+  "tokens": {
+    "input": 53439,
+    "output": 1003
+  }
+}

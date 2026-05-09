@@ -1,0 +1,14 @@
+[package]
+name = "part2_std"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+esp-idf-sys = { version = "0.34", features = ["bin"] }
+esp-idf-hal = "0.43.1"
+esp-idf-svc = "0.48.1"
+log = "0.4"
+anyhow = "1.0"
+
+[build-dependencies]
+embuild = "0.31"
